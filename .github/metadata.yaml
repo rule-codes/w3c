@@ -1,6 +1,0 @@
-description: "Shared root namespace for W3C specifications."
-homepage: "https://rule.codes"
-readme:
-  family: E
-embedded-target: W3C
-class: standard

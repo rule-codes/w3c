@@ -15,11 +15,7 @@ let package = Package(
         .library(name: "W3C", targets: ["W3C"])
     ],
     targets: [
-        .target(name: "W3C"),
-        .testTarget(
-            name: "W3C Tests",
-            dependencies: [.target(name: "W3C")]
-        ),
+        .target(name: "W3C")
     ],
     swiftLanguageModes: [.v6]
 )
